@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vipin // systems &amp; security</title>
+    <meta
+      name="description"
+      content="Vipin Chander Pal. MTech CSE at IIT Bombay, ex software engineer, into systems and network security."
+    />
+    <meta name="color-scheme" content="dark" />
+
+    <link rel="stylesheet" href="./style.css">
+  </head>
+
+  <body class="crt">
+    <main>
+      <!-- hero terminal section -->
+      <header class="term" id="terminal">
+        <div class="bar" aria-hidden="true">
+          <span class="dot a"></span><span class="dot b"></span
+          ><span class="dot c"></span>
+          <span class="path">vipin@iitb: ~</span>
+        </div>
+
+        <div class="screen">
+          <div class="log" id="log" aria-live="polite" role="log"></div>
+
+          <div id="line" class="prompt">
+            <span class="ps1"
+              ><b>vipin@iitb</b>:<span class="tilde">~</span>$</span
+            >
+            <input
+              id="cmd"
+              name="cmd"
+              aria-label="terminal command input"
+              spellcheck="false"
+              autocapitalize="off"
+              autocomplete="off"
+            />
+          </div>
+
+          <div class="chips" id="chips">
+            <button class="chip" data-cmd="about">about</button>
+            <button class="chip" data-cmd="experience">experience</button>
+            <button class="chip" data-cmd="skills">skills</button>
+            <button class="chip" data-cmd="hobbies">hobbies</button>
+            <button class="chip" data-cmd="contact">contact</button>
+            <button class="chip" data-cmd="help">help</button>
+          </div>
+          <p class="hint">
+            psst, try <code>neofetch</code> or <code>sudo hire vipin</code>
+          </p>
+
+          <noscript>
+            <span class="nojs"
+              >JS is off, so the terminal is just for show. The good news:
+              everything below still reads fine. Scroll down.</span
+            >
+          </noscript>
+        </div>
+      </header>
+
+      <section id="about">
+        <h2 class="fname">cat about.md</h2>
+        <p>
+          I'm Vipin. Right now I'm doing my MTech in CSE at IIT
+          Bombay. Before this I worked as a software engineer for about three
+          years, and I finished my undergrad at IIT BHU (Varanasi) back in 2023.
+        </p>
+        <p>
+          Most of what I care about is building systems that are fast and hard
+          to break into, usually on the systems and network security side. When
+          I'm not doing that I'm probably automating something I don't want to
+          do twice, or poking at cloud native tooling to see how it behaves.
+        </p>
+      </section>
+
+      <section id="experience">
+        <h2 class="fname">cat career.log</h2>
+        <div class="rows">
+          <div class="row">
+            <span class="k">2026-now</span
+            ><span class="v"
+              >MTech, CSE @ IIT Bombay. Back to being a student, on
+              purpose.</span
+            >
+          </div>
+          <div class="row">
+            <span class="k">2023-2026</span
+            ><span class="v"
+              >Software Engineer, ~3 years. Shipped things, broke things, fixed
+              most of them.</span
+            >
+          </div>
+          <div class="row">
+            <span class="k">2023</span
+            ><span class="v"
+              >B.Tech @ IIT BHU, Varanasi. Graduated, then immediately missed
+              it.</span
+            >
+          </div>
+        </div>
+      </section>
+
+      <section id="skills">
+        <h2 class="fname">ls skills/</h2>
+        <div class="rows">
+          <div class="row">
+            <span class="k">systems/</span
+            ><span class="v comment"
+              >making things efficient and hard to knock over</span
+            >
+          </div>
+          <div class="row">
+            <span class="k">netsec/</span
+            ><span class="v comment">the productive kind of paranoia</span>
+          </div>
+          <div class="row">
+            <span class="k">automation/</span
+            ><span class="v comment">if I do it twice, I script it</span>
+          </div>
+          <div class="row">
+            <span class="k">cloud-native/</span
+            ><span class="v comment">containers, and their many feelings</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="hobbies">
+        <h2 class="fname">ls ~/life/</h2>
+        <div class="rows">
+          <div class="row">
+            <span class="k">music/</span
+            ><span class="v comment"
+              >there is almost always something playing</span
+            >
+          </div>
+          <div class="row">
+            <span class="k">books/</span
+            ><span class="v comment"
+              >between reads. ask me for recommendations</span
+            >
+          </div>
+          <div class="row">
+            <span class="k">travel/</span
+            ><span class="v comment">a new place beats the same place</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2 class="fname">cat contact.txt</h2>
+        <div class="rows">
+          <div class="row">
+            <span class="k">email</span
+            ><span class="v"
+              ><a href="mailto:vipin29suthar@gmail.com">vipin29suthar@gmail.com</a></span
+            >
+          </div>
+          <div class="row">
+            <span class="k">github</span
+            ><span class="v"><a href="https://github.com/vip-suthar">github.com/vip-suthar</a></span>
+          </div>
+          <div class="row">
+            <span class="k">linkedin</span
+            ><span class="v"><a href="https://linkedin.com/in/vipinsuthar29">linkedin.com/in/vipinsuthar29</a></span>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        built with humar, coffee, and stubbornness. view source if
+        you don't believe me.
+      </footer>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
